@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ggufusion"
+version = "0.1.0"
+description = "High-performance GGUF diffusion backend with kernel-oriented runtime, inspection, and probe surfaces"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+test = ["numpy", "pytest"]
+
+[project.scripts]
+ggufusion = "ggufusion.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

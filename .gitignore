@@ -1,0 +1,21 @@
+.DS_Store
+.omx/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.coverage
+.env
+.env.*
+!.env.example
+
+# Local benchmark outputs and machine-specific debris
+artifacts/*
+!artifacts/README.md
+notes/
+reports/
