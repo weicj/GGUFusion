@@ -184,3 +184,7 @@ python scripts/run_model_workflow_ab.py \
 The recommended public route is still **single-card execution**. Dual-GPU
 tensor parallel remains an active development track, not a default release
 claim.
+
+## License
+
+GGUFusion is licensed under the Apache License 2.0. See [LICENSE](LICENSE).

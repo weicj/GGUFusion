@@ -170,3 +170,7 @@ python scripts/run_model_workflow_ab.py \
 ## 当前推荐
 
 当前最推荐的公开使用路线仍然是**单卡**。双卡 TP 仍在研发中，还不是默认发布能力。
+
+## 许可证
+
+GGUFusion 采用 Apache License 2.0。完整条款见 [LICENSE](LICENSE)。
